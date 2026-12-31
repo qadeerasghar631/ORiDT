@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.py[cod]
+.ipynb_checkpoints/
+data/
+runs/
+*.pt
+*.pth
+*.ckpt
+*.zip
